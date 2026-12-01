@@ -1,13 +1,29 @@
 {
-  "generatedAt": "2026-12-02T06:22:55+09:00",
+  "generatedAt": "2026-12-02T08:29:14+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-02 06:22",
+      "at": "2026-12-02 08:28",
       "slack": "OK",
-      "ok": [],
-      "ng": [],
-      "errors": [],
+      "ok": [
+        "gokigen"
+      ],
+      "ng": [
+        "limitless",
+        "udemy"
+      ],
+      "errors": [
+        {
+          "file": "intake_limitless_2026-12-01_0812.json",
+          "ledger": "limitless",
+          "why": "知らないキーが入っている: src（schemaに無い。書き間違い？）"
+        },
+        {
+          "file": "intake_udemy_2026-12-02_0812.json",
+          "ledger": "udemy",
+          "why": "知らないキーが入っている: total（schemaに無い。書き間違い？）"
+        }
+      ],
       "pending": [],
       "boxUrl": "https://drive.google.com/drive/folders/11vKulLngNXp5AVVF74VzG6HEXOQlUww4"
     }
@@ -2348,6 +2364,23 @@
       "dining": null,
       "routine": null,
       "note": "あすけん8:06：体重84.8・体脂肪30.9・筋肉55.7・内臓11・体内年齢62・BMI28.3・基礎代謝1635。Oura 8:48：コンディション56（休憩を取りましょう）・睡眠80・アクティビティ89・レジリエンスやや不足。眠り23:43〜7:42。最低心拍89（平均93）・心拍変動8ミリ秒・体表温±0℃・呼吸16.2/分。前夜11/30は会食（18:00〜・丸の内）。会食枠の区分は社長に未確認"
+    },
+    {
+      "date": "2026-12-02",
+      "dow": "水",
+      "weight": 84.9,
+      "fat": 30.9,
+      "muscle": 55.7,
+      "visceral": 11,
+      "bodyAge": 62,
+      "bpHigh": null,
+      "bpLow": null,
+      "mood": null,
+      "sleep": 86,
+      "exercise": null,
+      "dining": null,
+      "routine": null,
+      "note": "朝の点呼 8:12。Oura：コンディション75・睡眠86・アクティビティ83・レジリエンスやや不足。Ouraの表示「安静時心拍数の上昇」。BMI28.4・基礎代謝1637・皮下脂肪率27.3・体水分率49.9・骨格筋率44.7。"
     }
   ],
   "udemyCourses": [
