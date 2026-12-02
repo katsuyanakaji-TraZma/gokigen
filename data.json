@@ -1,29 +1,13 @@
 {
-  "generatedAt": "2026-12-02T08:29:14+09:00",
+  "generatedAt": "2026-12-02T12:41:20+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-02 08:28",
+      "at": "2026-12-02 12:40",
       "slack": "OK",
-      "ok": [
-        "gokigen"
-      ],
-      "ng": [
-        "limitless",
-        "udemy"
-      ],
-      "errors": [
-        {
-          "file": "intake_limitless_2026-12-01_0812.json",
-          "ledger": "limitless",
-          "why": "知らないキーが入っている: src（schemaに無い。書き間違い？）"
-        },
-        {
-          "file": "intake_udemy_2026-12-02_0812.json",
-          "ledger": "udemy",
-          "why": "知らないキーが入っている: total（schemaに無い。書き間違い？）"
-        }
-      ],
+      "ok": [],
+      "ng": [],
+      "errors": [],
       "pending": [],
       "boxUrl": "https://drive.google.com/drive/folders/11vKulLngNXp5AVVF74VzG6HEXOQlUww4"
     }
