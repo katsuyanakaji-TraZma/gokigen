@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-04T06:22:56+09:00",
+  "generatedAt": "2026-12-04T08:28:43+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-04 06:22",
+      "at": "2026-12-04 08:28",
       "slack": "OK",
-      "ok": [],
+      "ok": [
+        "gokigen",
+        "udemy"
+      ],
       "ng": [],
       "errors": [],
       "pending": [],
@@ -32,7 +35,7 @@
     "udemyFiles": [
       {
         "name": "Udemy台帳_base",
-        "rows": 2688
+        "rows": 2698
       },
       {
         "name": "Udemy台帳_2026-07-12",
@@ -2382,6 +2385,23 @@
       "dining": null,
       "routine": null,
       "note": "朝の点呼 7:50。Oura：コンディション67・睡眠78・アクティビティ80・レジリエンスやや不足。Ouraの表示「無理はしないようにしましょう」「安静時心拍数は通常より高めのまま」。最低心拍66・平均76・平均心拍変動15ミリ秒・体表温+0.1・呼吸16.0。BMI28.4・基礎代謝1638・除脂肪体重58.7・皮下脂肪率27.4・体水分率49.8・骨量2.9・骨格筋率44.6・たんぱく質率15.7。リミットレスは不調のため無し（本人申告）。"
+    },
+    {
+      "date": "2026-12-04",
+      "dow": "金",
+      "weight": 85,
+      "fat": 30.9,
+      "muscle": 55.8,
+      "visceral": 11,
+      "bodyAge": 62,
+      "bpHigh": null,
+      "bpLow": null,
+      "mood": null,
+      "sleep": 71,
+      "exercise": null,
+      "dining": null,
+      "routine": null,
+      "note": "朝の点呼7:35。Oura：睡眠71・コンディション60「休息を忘れずに」・アクティビティ82・レジリエンスやや不足。リミットレスはサービス提供終了（社長）。"
     }
   ],
   "udemyCourses": [
@@ -2457,83 +2477,6 @@
     }
   ],
   "udemy": [
-    {
-      "date": "2026-10-24",
-      "time": "7:40",
-      "rows": [
-        {
-          "id": "C01",
-          "cumEnroll": 561,
-          "monthEnroll": 27,
-          "cumRevenue": 622.4,
-          "rating": 4.17
-        },
-        {
-          "id": "C02",
-          "cumEnroll": 5488,
-          "monthEnroll": 178,
-          "cumRevenue": 8684.76,
-          "rating": 4.17
-        },
-        {
-          "id": "C03",
-          "cumEnroll": 3000,
-          "monthEnroll": 63,
-          "cumRevenue": 4723.88,
-          "rating": 4.1,
-          "note": "累計3,000人到達"
-        },
-        {
-          "id": "C04",
-          "cumEnroll": 4176,
-          "monthEnroll": 63,
-          "cumRevenue": 3951.49,
-          "rating": 4.14
-        },
-        {
-          "id": "C05",
-          "cumEnroll": 4632,
-          "monthEnroll": 17,
-          "cumRevenue": 7494.96,
-          "rating": 4.02
-        },
-        {
-          "id": "C06",
-          "cumEnroll": 8030,
-          "monthEnroll": 112,
-          "cumRevenue": 15240.11,
-          "rating": 4.12
-        },
-        {
-          "id": "C07",
-          "cumEnroll": 5055,
-          "monthEnroll": 68,
-          "cumRevenue": 11476.62,
-          "rating": 4.09
-        },
-        {
-          "id": "C08",
-          "cumEnroll": 8180,
-          "monthEnroll": 25,
-          "cumRevenue": 26558.1,
-          "rating": 3.92
-        },
-        {
-          "id": "C09",
-          "cumEnroll": 15944,
-          "monthEnroll": 297,
-          "cumRevenue": 50829.2,
-          "rating": 4.14
-        },
-        {
-          "id": "C10",
-          "cumEnroll": 18359,
-          "monthEnroll": 133,
-          "cumRevenue": 68763.07,
-          "rating": 4.2
-        }
-      ]
-    },
     {
       "date": "2026-10-25",
       "time": "5:15",
@@ -4878,6 +4821,92 @@
           "monthEnroll": 5,
           "cumRevenue": 69287.19,
           "rating": 4.21,
+          "note": "UdemyのコースID 3703214"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "7:35",
+      "rows": [
+        {
+          "id": "C01",
+          "cumEnroll": 588,
+          "monthEnroll": 0,
+          "cumRevenue": 686,
+          "rating": 4.24,
+          "note": "UdemyのコースID 6234759"
+        },
+        {
+          "id": "C02",
+          "cumEnroll": 5795,
+          "monthEnroll": 22,
+          "cumRevenue": 9091.42,
+          "rating": 4.14,
+          "note": "UdemyのコースID 6234765"
+        },
+        {
+          "id": "C03",
+          "cumEnroll": 3102,
+          "monthEnroll": 5,
+          "cumRevenue": 4827.97,
+          "rating": 3.98,
+          "note": "UdemyのコースID 6185761"
+        },
+        {
+          "id": "C04",
+          "cumEnroll": 4267,
+          "monthEnroll": 7,
+          "cumRevenue": 4010.28,
+          "rating": 4.12,
+          "note": "UdemyのコースID 5756242"
+        },
+        {
+          "id": "C05",
+          "cumEnroll": 4685,
+          "monthEnroll": 5,
+          "cumRevenue": 7537.4,
+          "rating": 4.05,
+          "note": "UdemyのコースID 5762292"
+        },
+        {
+          "id": "C06",
+          "cumEnroll": 8194,
+          "monthEnroll": 12,
+          "cumRevenue": 15425.14,
+          "rating": 4.08,
+          "note": "UdemyのコースID 5641532"
+        },
+        {
+          "id": "C07",
+          "cumEnroll": 5189,
+          "monthEnroll": 3,
+          "cumRevenue": 11640.92,
+          "rating": 4.24,
+          "note": "UdemyのコースID 5549202"
+        },
+        {
+          "id": "C08",
+          "cumEnroll": 8225,
+          "monthEnroll": 3,
+          "cumRevenue": 26624.29,
+          "rating": 4.15,
+          "note": "UdemyのコースID 4834936"
+        },
+        {
+          "id": "C09",
+          "cumEnroll": 16409,
+          "monthEnroll": 30,
+          "cumRevenue": 51943.3,
+          "rating": 4.13,
+          "note": "UdemyのコースID 4899484"
+        },
+        {
+          "id": "C10",
+          "cumEnroll": 18733,
+          "monthEnroll": 44,
+          "cumRevenue": 69287.19,
+          "rating": 4.25,
           "note": "UdemyのコースID 3703214"
         }
       ]
@@ -8172,53 +8201,53 @@
     },
     {
       "ym": "2026-12",
-      "enroll": 75072,
-      "newEnroll": 142,
+      "enroll": 75187,
+      "newEnroll": 257,
       "revenue": 201073.91,
-      "officialNew": 16,
-      "officialAsOf": "2026-12-02",
+      "officialNew": 131,
+      "officialAsOf": "2026-12-04",
       "from": "2026-11-30",
-      "to": "2026-12-02",
-      "records": 2,
+      "to": "2026-12-04",
+      "records": 3,
       "byCourse": {
         "C01": {
           "enroll": 588,
           "revenue": 686
         },
         "C02": {
-          "enroll": 5776,
+          "enroll": 5795,
           "revenue": 9091.42
         },
         "C03": {
-          "enroll": 3098,
+          "enroll": 3102,
           "revenue": 4827.97
         },
         "C04": {
-          "enroll": 4260,
+          "enroll": 4267,
           "revenue": 4010.28
         },
         "C05": {
-          "enroll": 4680,
+          "enroll": 4685,
           "revenue": 7537.4
         },
         "C06": {
-          "enroll": 8183,
+          "enroll": 8194,
           "revenue": 15425.14
         },
         "C07": {
-          "enroll": 5186,
+          "enroll": 5189,
           "revenue": 11640.92
         },
         "C08": {
-          "enroll": 8223,
+          "enroll": 8225,
           "revenue": 26624.29
         },
         "C09": {
-          "enroll": 16384,
+          "enroll": 16409,
           "revenue": 51943.3
         },
         "C10": {
-          "enroll": 18694,
+          "enroll": 18733,
           "revenue": 69287.19
         }
       }
