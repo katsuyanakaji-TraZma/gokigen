@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-04T12:41:28+09:00",
+  "generatedAt": "2026-12-05T06:23:13+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-04 12:40",
+      "at": "2026-12-05 06:22",
       "slack": "OK",
-      "ok": [],
+      "ok": [
+        "gokigen",
+        "udemy"
+      ],
       "ng": [],
       "errors": [],
       "pending": [],
@@ -14,7 +17,7 @@
   },
   "selfVersion": {
     "birth": "1969-04-30",
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-05",
     "major": 57,
     "minor": 8,
     "months": 692,
@@ -32,7 +35,7 @@
     "udemyFiles": [
       {
         "name": "Udemy台帳_base",
-        "rows": 2698
+        "rows": 2708
       },
       {
         "name": "Udemy台帳_2026-07-12",
@@ -2399,6 +2402,23 @@
       "dining": null,
       "routine": null,
       "note": "朝の点呼7:35。Oura：睡眠71・コンディション60「休息を忘れずに」・アクティビティ82・レジリエンスやや不足。リミットレスはサービス提供終了（社長）。"
+    },
+    {
+      "date": "2026-12-05",
+      "dow": "土",
+      "weight": null,
+      "fat": null,
+      "muscle": null,
+      "visceral": null,
+      "bodyAge": null,
+      "bpHigh": null,
+      "bpLow": null,
+      "mood": null,
+      "sleep": 75,
+      "exercise": null,
+      "dining": null,
+      "routine": null,
+      "note": "朝の点呼6:12。Oura：睡眠75・コンディション65「乗り切れるでしょう」・アクティビティ86・レジリエンスやや不足。体重のスクショは無し。"
     }
   ],
   "udemyCourses": [
@@ -2474,83 +2494,6 @@
     }
   ],
   "udemy": [
-    {
-      "date": "2026-10-25",
-      "time": "5:15",
-      "rows": [
-        {
-          "id": "C01",
-          "cumEnroll": 562,
-          "monthEnroll": 28,
-          "cumRevenue": 622.4,
-          "rating": 4.17
-        },
-        {
-          "id": "C02",
-          "cumEnroll": 5494,
-          "monthEnroll": 184,
-          "cumRevenue": 8684.76,
-          "rating": 4.17
-        },
-        {
-          "id": "C03",
-          "cumEnroll": 3000,
-          "monthEnroll": 63,
-          "cumRevenue": 4723.88,
-          "rating": 4.1
-        },
-        {
-          "id": "C04",
-          "cumEnroll": 4177,
-          "monthEnroll": 64,
-          "cumRevenue": 3951.49,
-          "rating": 4.14
-        },
-        {
-          "id": "C05",
-          "cumEnroll": 4632,
-          "monthEnroll": 17,
-          "cumRevenue": 7494.96,
-          "rating": 4.02
-        },
-        {
-          "id": "C06",
-          "cumEnroll": 8030,
-          "monthEnroll": 112,
-          "cumRevenue": 15240.11,
-          "rating": 4.11
-        },
-        {
-          "id": "C07",
-          "cumEnroll": 5057,
-          "monthEnroll": 70,
-          "cumRevenue": 11476.62,
-          "rating": 4.09
-        },
-        {
-          "id": "C08",
-          "cumEnroll": 8180,
-          "monthEnroll": 25,
-          "cumRevenue": 26558.1,
-          "rating": 3.94
-        },
-        {
-          "id": "C09",
-          "cumEnroll": 15947,
-          "monthEnroll": 300,
-          "cumRevenue": 50829.2,
-          "rating": 4.13,
-          "note": "10月の登録300人に到達"
-        },
-        {
-          "id": "C10",
-          "cumEnroll": 18360,
-          "monthEnroll": 134,
-          "cumRevenue": 68763.07,
-          "rating": 4.18
-        }
-      ]
-    },
     {
       "date": "2026-10-26",
       "time": "8:10",
@@ -4902,6 +4845,92 @@
           "id": "C10",
           "cumEnroll": 18733,
           "monthEnroll": 44,
+          "cumRevenue": 69287.19,
+          "rating": 4.25,
+          "note": "UdemyのコースID 3703214"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "6:12",
+      "rows": [
+        {
+          "id": "C01",
+          "cumEnroll": 588,
+          "monthEnroll": 0,
+          "cumRevenue": 686,
+          "rating": 4.22,
+          "note": "UdemyのコースID 6234759"
+        },
+        {
+          "id": "C02",
+          "cumEnroll": 5797,
+          "monthEnroll": 25,
+          "cumRevenue": 9091.42,
+          "rating": 4.14,
+          "note": "UdemyのコースID 6234765"
+        },
+        {
+          "id": "C03",
+          "cumEnroll": 3108,
+          "monthEnroll": 11,
+          "cumRevenue": 4827.97,
+          "rating": 3.97,
+          "note": "UdemyのコースID 6185761"
+        },
+        {
+          "id": "C04",
+          "cumEnroll": 4269,
+          "monthEnroll": 9,
+          "cumRevenue": 4010.28,
+          "rating": 4.12,
+          "note": "UdemyのコースID 5756242"
+        },
+        {
+          "id": "C05",
+          "cumEnroll": 4684,
+          "monthEnroll": 5,
+          "cumRevenue": 7537.4,
+          "rating": 4.05,
+          "note": "UdemyのコースID 5762292"
+        },
+        {
+          "id": "C06",
+          "cumEnroll": 8203,
+          "monthEnroll": 22,
+          "cumRevenue": 15425.14,
+          "rating": 4.1,
+          "note": "UdemyのコースID 5641532"
+        },
+        {
+          "id": "C07",
+          "cumEnroll": 5190,
+          "monthEnroll": 4,
+          "cumRevenue": 11640.92,
+          "rating": 4.23,
+          "note": "UdemyのコースID 5549202"
+        },
+        {
+          "id": "C08",
+          "cumEnroll": 8227,
+          "monthEnroll": 5,
+          "cumRevenue": 26624.29,
+          "rating": 4.15,
+          "note": "UdemyのコースID 4834936"
+        },
+        {
+          "id": "C09",
+          "cumEnroll": 16418,
+          "monthEnroll": 39,
+          "cumRevenue": 51943.3,
+          "rating": 4.14,
+          "note": "UdemyのコースID 4899484"
+        },
+        {
+          "id": "C10",
+          "cumEnroll": 18753,
+          "monthEnroll": 64,
           "cumRevenue": 69287.19,
           "rating": 4.25,
           "note": "UdemyのコースID 3703214"
@@ -8198,59 +8227,66 @@
     },
     {
       "ym": "2026-12",
-      "enroll": 75187,
-      "newEnroll": 257,
+      "enroll": 75237,
+      "newEnroll": 307,
       "revenue": 201073.91,
-      "officialNew": 131,
-      "officialAsOf": "2026-12-04",
+      "officialNew": 184,
+      "officialAsOf": "2026-12-05",
       "from": "2026-11-30",
-      "to": "2026-12-04",
-      "records": 3,
+      "to": "2026-12-05",
+      "records": 4,
       "byCourse": {
         "C01": {
           "enroll": 588,
           "revenue": 686
         },
         "C02": {
-          "enroll": 5795,
+          "enroll": 5797,
           "revenue": 9091.42
         },
         "C03": {
-          "enroll": 3102,
+          "enroll": 3108,
           "revenue": 4827.97
         },
         "C04": {
-          "enroll": 4267,
+          "enroll": 4269,
           "revenue": 4010.28
         },
         "C05": {
-          "enroll": 4685,
+          "enroll": 4684,
           "revenue": 7537.4
         },
         "C06": {
-          "enroll": 8194,
+          "enroll": 8203,
           "revenue": 15425.14
         },
         "C07": {
-          "enroll": 5189,
+          "enroll": 5190,
           "revenue": 11640.92
         },
         "C08": {
-          "enroll": 8225,
+          "enroll": 8227,
           "revenue": 26624.29
         },
         "C09": {
-          "enroll": 16409,
+          "enroll": 16418,
           "revenue": 51943.3
         },
         "C10": {
-          "enroll": 18733,
+          "enroll": 18753,
           "revenue": 69287.19
         }
       }
     }
   ],
   "warnings": [
+    {
+      "level": "info",
+      "kind": "enrollDrop",
+      "course": "C05",
+      "date": "2026-12-05",
+      "text": "C05 漢字一文字魔法の累計登録が 2026-12-04 の 4685人 → 2026-12-05 の 4684人 と1人減っています（返金などの小さな揺らぎとみられます）"
+    },
     {
       "level": "info",
       "kind": "enrollDrop",
@@ -16987,7 +17023,7 @@
     }
   },
   "knowledge": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-05",
     "kinds": [
       "教え",
       "トライ",
@@ -18119,9 +18155,9 @@
     }
   },
   "calendar": {
-    "asOf": "2026-12-04",
-    "from": "2026-12-04",
-    "to": "2027-06-04",
+    "asOf": "2026-12-05",
+    "from": "2026-12-05",
+    "to": "2027-06-05",
     "monthsAhead": 6,
     "monthCap": 12,
     "calendarName": "katsuya.nakaji@gmail.com",
