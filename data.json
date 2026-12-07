@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T08:29:02+09:00",
+  "generatedAt": "2026-12-07T12:42:13+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-07 08:28",
+      "at": "2026-12-07 12:40",
       "slack": "OK",
       "ok": [],
       "ng": [],
@@ -18167,49 +18167,14 @@
     "monthsAhead": 6,
     "monthCap": 12,
     "calendarName": "katsuya.nakaji@gmail.com",
-    "count": 9,
+    "count": 4,
     "events": [
-      {
-        "date": "2026-12-08",
-        "ym": "2026-12",
-        "title": "🎁ご褒美枠｜空き（客/師/恩/友/家族）",
-        "kind": "open",
-        "cat": null
-      },
-      {
-        "date": "2026-12-09",
-        "ym": "2026-12",
-        "title": "🎁ご褒美枠｜空き（客/師/恩/友/家族）",
-        "kind": "open",
-        "cat": null
-      },
       {
         "date": "2026-12-11",
         "ym": "2026-12",
         "title": "🎁ご褒美枠｜予約済み 友枠 中谷さん＠小野寺",
         "kind": "booked",
         "cat": "friend"
-      },
-      {
-        "date": "2026-12-11",
-        "ym": "2026-12",
-        "title": "🎁ご褒美枠｜空き（客/師/恩/友/家族）",
-        "kind": "open",
-        "cat": null
-      },
-      {
-        "date": "2026-12-18",
-        "ym": "2026-12",
-        "title": "🎁ご褒美枠｜空き（客/師/恩/友/家族）",
-        "kind": "open",
-        "cat": null
-      },
-      {
-        "date": "2026-12-22",
-        "ym": "2026-12",
-        "title": "🎁ご褒美枠｜空き（客/師/恩/友/家族）",
-        "kind": "open",
-        "cat": null
       },
       {
         "date": "2026-12-23",
