@@ -1,14 +1,11 @@
 {
-  "generatedAt": "2026-12-09T06:23:10+09:00",
+  "generatedAt": "2026-12-09T08:28:39+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-09 06:22",
+      "at": "2026-12-09 08:28",
       "slack": "OK",
-      "ok": [
-        "gokigen",
-        "udemy"
-      ],
+      "ok": [],
       "ng": [],
       "errors": [],
       "pending": [],
