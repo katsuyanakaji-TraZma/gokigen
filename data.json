@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T06:23:11+09:00",
+  "generatedAt": "2026-12-15T06:23:14+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-14 06:22",
+      "at": "2026-12-15 06:22",
       "slack": "OK",
       "ok": [],
       "ng": [],
@@ -14,7 +14,7 @@
   },
   "selfVersion": {
     "birth": "1969-04-30",
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-15",
     "major": 57,
     "minor": 8,
     "months": 692,
@@ -8338,11 +8338,11 @@
   ],
   "warnings": [
     {
-      "level": "info",
+      "level": "warn",
       "kind": "stale",
       "course": null,
       "date": "2026-12-08",
-      "text": "Udemy台帳が6日更新されていません（最新の記録は 2026-12-08）"
+      "text": "Udemy台帳が7日更新されていません（最新の記録は 2026-12-08）"
     },
     {
       "level": "info",
@@ -17087,7 +17087,7 @@
     }
   },
   "knowledge": {
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-15",
     "kinds": [
       "教え",
       "トライ",
@@ -18219,9 +18219,9 @@
     }
   },
   "calendar": {
-    "asOf": "2026-12-14",
-    "from": "2026-12-14",
-    "to": "2027-06-14",
+    "asOf": "2026-12-15",
+    "from": "2026-12-15",
+    "to": "2027-06-15",
     "monthsAhead": 6,
     "monthCap": 12,
     "calendarName": "katsuya.nakaji@gmail.com",
