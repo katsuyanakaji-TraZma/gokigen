@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-21T06:22:45+09:00",
+  "generatedAt": "2026-12-22T06:23:04+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-21 06:22",
+      "at": "2026-12-22 06:22",
       "slack": "OK",
-      "ok": [],
+      "ok": [
+        "gokigen"
+      ],
       "ng": [],
       "errors": [],
       "pending": [],
@@ -14,7 +16,7 @@
   },
   "selfVersion": {
     "birth": "1969-04-30",
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "major": 57,
     "minor": 8,
     "months": 692,
@@ -2484,6 +2486,23 @@
       "dining": null,
       "routine": null,
       "note": "朝の点呼8:53。Oura：コンディション69・睡眠90・アクティビティ83・レジリエンスやや不足。※番人が12/19に、取込済みに直接置かれていた intake_udemy_2026-12-18_0853.json の中の体とOuraの数字を、12/17と同じ形に分けた。数字は変えていない。"
+    },
+    {
+      "date": "2026-12-21",
+      "dow": "月",
+      "weight": 83.4,
+      "fat": 30.4,
+      "muscle": 55.1,
+      "visceral": 10,
+      "bodyAge": 61,
+      "bpHigh": null,
+      "bpLow": null,
+      "mood": null,
+      "sleep": 89,
+      "exercise": null,
+      "dining": null,
+      "routine": null,
+      "note": "朝の点呼8:00（あすけん7:35・Oura7:32）。Oura：コンディション77・睡眠89・レジリエンス普通。アクティビティは画面で隠れて読めない（もとに記載）。BMI27.9。※番人が12/22に、取込済みに直接置かれていた intake_udemy_2026-12-21_0800.json の中の体とOuraの数字を、12/18と同じ形に分けた。数字は変えていない。"
     }
   ],
   "udemyCourses": [
@@ -8390,7 +8409,7 @@
       "kind": "stale",
       "course": null,
       "date": "2026-12-18",
-      "text": "Udemy台帳が3日更新されていません（最新の記録は 2026-12-18）"
+      "text": "Udemy台帳が4日更新されていません（最新の記録は 2026-12-18）"
     },
     {
       "level": "info",
@@ -17135,7 +17154,7 @@
     }
   },
   "knowledge": {
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "kinds": [
       "教え",
       "トライ",
@@ -18267,9 +18286,9 @@
     }
   },
   "calendar": {
-    "asOf": "2026-12-21",
-    "from": "2026-12-21",
-    "to": "2027-06-21",
+    "asOf": "2026-12-22",
+    "from": "2026-12-22",
+    "to": "2027-06-22",
     "monthsAhead": 6,
     "monthCap": 12,
     "calendarName": "katsuya.nakaji@gmail.com",
