@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-24T06:22:49+09:00",
+  "generatedAt": "2026-12-25T06:22:58+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-24 06:22",
+      "at": "2026-12-25 06:22",
       "slack": "OK",
-      "ok": [],
+      "ok": [
+        "gokigen",
+        "udemy"
+      ],
       "ng": [],
       "errors": [],
       "pending": [],
@@ -14,7 +17,7 @@
   },
   "selfVersion": {
     "birth": "1969-04-30",
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "major": 57,
     "minor": 8,
     "months": 692,
@@ -32,7 +35,7 @@
     "udemyFiles": [
       {
         "name": "Udemy台帳_base",
-        "rows": 2758
+        "rows": 2768
       },
       {
         "name": "Udemy台帳_2026-07-12",
@@ -2501,6 +2504,23 @@
       "dining": null,
       "routine": null,
       "note": "朝の点呼8:00（あすけん7:35・Oura7:32）。Oura：コンディション77・睡眠89・レジリエンス普通。アクティビティは画面で隠れて読めない（もとに記載）。BMI27.9。※番人が12/22に、取込済みに直接置かれていた intake_udemy_2026-12-21_0800.json の中の体とOuraの数字を、12/18と同じ形に分けた。数字は変えていない。"
+    },
+    {
+      "date": "2026-12-24",
+      "dow": "木",
+      "weight": 83.9,
+      "fat": 30.5,
+      "muscle": 55.4,
+      "visceral": 10,
+      "bodyAge": null,
+      "bpHigh": null,
+      "bpLow": null,
+      "mood": null,
+      "sleep": 56,
+      "exercise": null,
+      "dining": null,
+      "routine": null,
+      "note": "朝の点呼9:27（あすけん8:36・Oura9:25）。Oura：コンディション61・睡眠56・アクティビティ60・レジリエンス普通。体年齢はもとに無い。※番人が12/25に、取込済みに直接置かれていた intake_gokigen_2026-12-24_0927.json を12/21と同じ形に置き換えた。数字は変えていない。"
     }
   ],
   "udemyCourses": [
@@ -2576,85 +2596,6 @@
     }
   ],
   "udemy": [
-    {
-      "date": "2026-10-31",
-      "time": "11:14",
-      "rows": [
-        {
-          "id": "C01",
-          "cumEnroll": 569,
-          "monthEnroll": 35,
-          "cumRevenue": 622.4,
-          "rating": 4.17
-        },
-        {
-          "id": "C02",
-          "cumEnroll": 5538,
-          "monthEnroll": 229,
-          "cumRevenue": 8686.4,
-          "rating": 4.15
-        },
-        {
-          "id": "C03",
-          "cumEnroll": 3022,
-          "monthEnroll": 85,
-          "cumRevenue": 4723.88,
-          "rating": 4.08
-        },
-        {
-          "id": "C04",
-          "cumEnroll": 4200,
-          "monthEnroll": 88,
-          "cumRevenue": 3951.49,
-          "rating": 4.06
-        },
-        {
-          "id": "C05",
-          "cumEnroll": 4643,
-          "monthEnroll": 28,
-          "cumRevenue": 7495.96,
-          "rating": 4.03
-        },
-        {
-          "id": "C06",
-          "cumEnroll": 8048,
-          "monthEnroll": 130,
-          "cumRevenue": 15240.99,
-          "rating": 4.12
-        },
-        {
-          "id": "C07",
-          "cumEnroll": 5075,
-          "monthEnroll": 89,
-          "cumRevenue": 11476.62,
-          "rating": 4.18
-        },
-        {
-          "id": "C08",
-          "cumEnroll": 8189,
-          "monthEnroll": 35,
-          "cumRevenue": 26566.36,
-          "rating": 3.99,
-          "note": "収益+$8.26"
-        },
-        {
-          "id": "C09",
-          "cumEnroll": 16014,
-          "monthEnroll": 369,
-          "cumRevenue": 50830.04,
-          "rating": 4.12,
-          "note": "前日比+19"
-        },
-        {
-          "id": "C10",
-          "cumEnroll": 18387,
-          "monthEnroll": 163,
-          "cumRevenue": 68808.32,
-          "rating": 4.18,
-          "note": "収益+$45.25。概要：10月収益$109.45（前日$65.00）／累計$198,442.64／10月登録1,251／累計73,685／講師評価4.13"
-        }
-      ]
-    },
     {
       "date": "2026-11-03",
       "time": "4:21",
@@ -5056,6 +4997,92 @@
           "cumRevenue": null,
           "rating": null,
           "note": "UdemyのコースID 3703214（アプリ表示名：コーチング＆リーダーシップ（決定版））"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time": "9:27",
+      "rows": [
+        {
+          "id": "C01",
+          "cumEnroll": 603,
+          "monthEnroll": 15,
+          "cumRevenue": null,
+          "rating": 4.24,
+          "note": "UdemyのコースID 6234759（アプリ表示名：組織適応の教科書）"
+        },
+        {
+          "id": "C02",
+          "cumEnroll": 5962,
+          "monthEnroll": 192,
+          "cumRevenue": null,
+          "rating": 4.16,
+          "note": "UdemyのコースID 6234765（アプリ表示名：『老害』と呼ばせない）"
+        },
+        {
+          "id": "C03",
+          "cumEnroll": 3175,
+          "monthEnroll": 79,
+          "cumRevenue": null,
+          "rating": 3.88,
+          "note": "UdemyのコースID 6185761（アプリ表示名：年上部下・ベテラン部下）"
+        },
+        {
+          "id": "C04",
+          "cumEnroll": 4307,
+          "monthEnroll": 49,
+          "cumRevenue": null,
+          "rating": 4.17,
+          "note": "UdemyのコースID 5756242（アプリ表示名：耳から学ぶビジネストレンド）"
+        },
+        {
+          "id": "C05",
+          "cumEnroll": 4698,
+          "monthEnroll": 22,
+          "cumRevenue": null,
+          "rating": 3.81,
+          "note": "UdemyのコースID 5762292（アプリ表示名：未来を決めれば人生は変わる）"
+        },
+        {
+          "id": "C06",
+          "cumEnroll": 8305,
+          "monthEnroll": 128,
+          "cumRevenue": null,
+          "rating": 4.06,
+          "note": "UdemyのコースID 5641532（アプリ表示名：変わる技術）"
+        },
+        {
+          "id": "C07",
+          "cumEnroll": 5228,
+          "monthEnroll": 42,
+          "cumRevenue": null,
+          "rating": 4.18,
+          "note": "UdemyのコースID 5549202（アプリ表示名：承認パワー）"
+        },
+        {
+          "id": "C08",
+          "cumEnroll": 8258,
+          "monthEnroll": 38,
+          "cumRevenue": null,
+          "rating": 4.18,
+          "note": "UdemyのコースID 4834936（アプリ表示名：ご機嫌ルーティン）"
+        },
+        {
+          "id": "C09",
+          "cumEnroll": 16603,
+          "monthEnroll": 226,
+          "cumRevenue": null,
+          "rating": 4.06,
+          "note": "UdemyのコースID 4899484（アプリ表示名：教える技術／育む技術）"
+        },
+        {
+          "id": "C10",
+          "cumEnroll": 19022,
+          "monthEnroll": 335,
+          "cumRevenue": null,
+          "rating": 4.3,
+          "note": "UdemyのコースID 3703214（アプリ表示名：コーチング＆リーダーシップ決定版）"
         }
       ]
     }
@@ -8349,66 +8376,59 @@
     },
     {
       "ym": "2026-12",
-      "enroll": 75862,
-      "newEnroll": 932,
+      "enroll": 76161,
+      "newEnroll": 1231,
       "revenue": 201073.91,
-      "officialNew": 821,
-      "officialAsOf": "2026-12-18",
+      "officialNew": 1126,
+      "officialAsOf": "2026-12-24",
       "from": "2026-11-30",
-      "to": "2026-12-18",
-      "records": 9,
+      "to": "2026-12-24",
+      "records": 10,
       "byCourse": {
         "C01": {
-          "enroll": 598,
+          "enroll": 603,
           "revenue": 686
         },
         "C02": {
-          "enroll": 5911,
+          "enroll": 5962,
           "revenue": 9091.42
         },
         "C03": {
-          "enroll": 3157,
+          "enroll": 3175,
           "revenue": 4827.97
         },
         "C04": {
-          "enroll": 4294,
+          "enroll": 4307,
           "revenue": 4010.28
         },
         "C05": {
-          "enroll": 4697,
+          "enroll": 4698,
           "revenue": 7537.4
         },
         "C06": {
-          "enroll": 8266,
+          "enroll": 8305,
           "revenue": 15425.14
         },
         "C07": {
-          "enroll": 5219,
+          "enroll": 5228,
           "revenue": 11640.92
         },
         "C08": {
-          "enroll": 8249,
+          "enroll": 8258,
           "revenue": 26624.29
         },
         "C09": {
-          "enroll": 16542,
+          "enroll": 16603,
           "revenue": 51943.3
         },
         "C10": {
-          "enroll": 18929,
+          "enroll": 19022,
           "revenue": 69287.19
         }
       }
     }
   ],
   "warnings": [
-    {
-      "level": "info",
-      "kind": "stale",
-      "course": null,
-      "date": "2026-12-18",
-      "text": "Udemy台帳が6日更新されていません（最新の記録は 2026-12-18）"
-    },
     {
       "level": "info",
       "kind": "enrollDrop",
@@ -17152,7 +17172,7 @@
     }
   },
   "knowledge": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "kinds": [
       "教え",
       "トライ",
@@ -18284,21 +18304,14 @@
     }
   },
   "calendar": {
-    "asOf": "2026-12-24",
-    "from": "2026-12-24",
-    "to": "2027-06-24",
+    "asOf": "2026-12-25",
+    "from": "2026-12-25",
+    "to": "2027-06-25",
     "monthsAhead": 6,
     "monthCap": 12,
     "calendarName": "katsuya.nakaji@gmail.com",
-    "count": 2,
+    "count": 1,
     "events": [
-      {
-        "date": "2026-12-24",
-        "ym": "2026-12",
-        "title": "🎁ご褒美枠｜家族推奨（12月分・クリスマスイブ）",
-        "kind": "open",
-        "cat": null
-      },
       {
         "date": "2026-12-29",
         "ym": "2026-12",
