@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-25T08:28:24+09:00",
+  "generatedAt": "2026-12-26T06:22:56+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-25 08:28",
+      "at": "2026-12-26 06:22",
       "slack": "OK",
-      "ok": [],
+      "ok": [
+        "gokigen"
+      ],
       "ng": [],
       "errors": [],
       "pending": [],
@@ -14,7 +16,7 @@
   },
   "selfVersion": {
     "birth": "1969-04-30",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "major": 57,
     "minor": 8,
     "months": 692,
@@ -2518,6 +2520,23 @@
       "dining": null,
       "routine": null,
       "note": "朝の点呼9:27（あすけん8:36・Oura9:25）。Oura：コンディション61・睡眠56・アクティビティ60・レジリエンス普通。体年齢はもとに無い。※番人が12/25に、取込済みに直接置かれていた intake_gokigen_2026-12-24_0927.json を12/21と同じ形に置き換えた。数字は変えていない。"
+    },
+    {
+      "date": "2026-12-25",
+      "dow": "金",
+      "weight": 84.6,
+      "fat": 30.8,
+      "muscle": 55.6,
+      "visceral": 11,
+      "bodyAge": null,
+      "bpHigh": null,
+      "bpLow": null,
+      "mood": null,
+      "sleep": 79,
+      "exercise": null,
+      "dining": null,
+      "routine": null,
+      "note": "朝の点呼7:20（あすけん6:16・Oura7:21）。Oura：コンディション64・睡眠79・アクティビティ60・レジリエンス普通・昨夜は心拍数が普段より高かった。体年齢はもとに無い。※出したあとの番人が12/26に、取込済みに直接置かれていた intake_gokigen_2026-12-25_0720.json を12/24と同じ形に置き換えた。数字は変えていない。"
     }
   ],
   "udemyCourses": [
@@ -17169,7 +17188,7 @@
     }
   },
   "knowledge": {
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "kinds": [
       "教え",
       "トライ",
@@ -18301,9 +18320,9 @@
     }
   },
   "calendar": {
-    "asOf": "2026-12-25",
-    "from": "2026-12-25",
-    "to": "2027-06-25",
+    "asOf": "2026-12-26",
+    "from": "2026-12-26",
+    "to": "2027-06-26",
     "monthsAhead": 6,
     "monthCap": 12,
     "calendarName": "katsuya.nakaji@gmail.com",
