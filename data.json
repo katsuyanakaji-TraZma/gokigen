@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T06:22:46+09:00",
+  "generatedAt": "2026-12-30T06:22:50+09:00",
   "version": "2.0",
   "meta": {
     "intake": {
-      "at": "2026-12-29 06:22",
+      "at": "2026-12-30 06:22",
       "slack": "OK",
       "ok": [],
       "ng": [],
@@ -14,7 +14,7 @@
   },
   "selfVersion": {
     "birth": "1969-04-30",
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "major": 57,
     "minor": 8,
     "months": 692,
@@ -8448,7 +8448,7 @@
       "kind": "stale",
       "course": null,
       "date": "2026-12-24",
-      "text": "Udemy台帳が5日更新されていません（最新の記録は 2026-12-24）"
+      "text": "Udemy台帳が6日更新されていません（最新の記録は 2026-12-24）"
     },
     {
       "level": "info",
@@ -17193,7 +17193,7 @@
     }
   },
   "knowledge": {
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "kinds": [
       "教え",
       "トライ",
@@ -18325,22 +18325,14 @@
     }
   },
   "calendar": {
-    "asOf": "2026-12-29",
-    "from": "2026-12-29",
-    "to": "2027-06-29",
+    "asOf": "2026-12-30",
+    "from": "2026-12-30",
+    "to": "2027-06-30",
     "monthsAhead": 6,
     "monthCap": 12,
     "calendarName": "katsuya.nakaji@gmail.com",
-    "count": 1,
-    "events": [
-      {
-        "date": "2026-12-29",
-        "ym": "2026-12",
-        "title": "🎁ご褒美枠｜空き（客/師/恩/友/家族）",
-        "kind": "open",
-        "cat": null
-      }
-    ],
+    "count": 0,
+    "events": [],
     "skipped": []
   },
   "note": {
